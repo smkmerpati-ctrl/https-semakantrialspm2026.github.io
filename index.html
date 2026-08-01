@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semakan Trial SPM 2026</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f2f5f8;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:white;
+width:360px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,.2);
+text-align:center;
+}
+
+img{
+width:90px;
+margin-bottom:10px;
+}
+
+h2{
+margin:5px;
+}
+
+input{
+width:90%;
+padding:12px;
+margin-top:12px;
+font-size:16px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+margin-top:20px;
+width:95%;
+padding:12px;
+background:#198754;
+color:white;
+border:none;
+font-size:17px;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#157347;
+}
+
+#loading{
+display:none;
+margin-top:15px;
+color:green;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>SEMAKAN KEPUTUSAN</h2>
+
+<h3>TRIAL SPM 2026</h3>
+
+<p>SMK MERPATI SANDAKAN</p>
+
+<input id="ic" placeholder="No. Kad Pengenalan">
+
+<input id="ag" placeholder="Angka Giliran">
+
+<button onclick="semak()">SEMAK KEPUTUSAN</button>
+
+<div id="loading">
+Sedang menyemak keputusan...
+</div>
+
+</div>
+
+<script>
+
+function semak(){
+
+document.getElementById("loading").style.display="block";
+
+setTimeout(function(){
+
+let ic=document.getElementById("ic").value;
+
+let ag=document.getElementById("ag").value;
+
+if(ic=="090209121199" && ag=="26261199"){
+
+window.location.href="result.html";
+
+}else{
+
+alert("No. Kad Pengenalan atau Angka Giliran tidak dijumpai.");
+
+}
+
+},2000);
+
+}
+
+</script>
+
+</body>
+</html>
